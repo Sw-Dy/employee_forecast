@@ -1,0 +1,35 @@
+[project]
+name = "workforce-intelligence-platform"
+version = "0.1.0"
+description = "Production-grade workforce intelligence platform for attendance analytics, ML, forecasting, API, and dashboard."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "catboost",
+  "faiss-cpu; platform_system != 'Windows'",
+  "faiss",
+  "fastapi",
+  "holidays",
+  "numpy",
+  "openpyxl",
+  "pandas",
+  "prophet",
+  "pydantic",
+  "python-dotenv",
+  "scikit-learn",
+  "shap",
+  "sqlalchemy",
+  "streamlit",
+  "uvicorn",
+  "xgboost",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
